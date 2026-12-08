@@ -10,5 +10,6 @@ dependencies = [
     "pyjwt[crypto]>=2.15.1",
     "python-dotenv>=1.2.4",
     "sqlalchemy>=2.0.55",
+    "stripe>=17.1.0",
     "uvicorn>=0.54.0",
 ]
